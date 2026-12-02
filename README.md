@@ -23,6 +23,53 @@ As especificações Markdown em `docs/` (`definicao-escopo-sintaxe-semantica.md`
 código atual. O PDF `especificacao-java-subset.pdf` permanece apenas como
 rascunho histórico.
 
+## 👥 Equipe
+
+<h2 align="center">JAVA2C</h2>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/CaioMota16">
+        <img src="https://github.com/CaioMota16.png" width="200px;" alt="Caio"/>
+        <br />
+        <sub><b>Caio</b></sub>
+        <br />
+        <sub>Desenvolvedor</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Flyxs">
+        <img src="https://github.com/Flyxs.png" width="200px;" alt="Felype"/>
+        <br />
+        <sub><b>Felype</b></sub>
+        <br />
+        <sub>Desenvolvedor</sub>
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://github.com/thatsrenan">
+        <img src="https://github.com/thatsrenan.png" width="200px;" alt="Renan"/>
+        <br />
+        <sub><b>Renan</b></sub>
+        <br />
+        <sub>Desenvolvedor</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/VitorRoss1">
+        <img src="https://github.com/VitorRoss1.png" width="200px;" alt="Vitor"/>
+        <br />
+        <sub><b>Vitor Rossi</b></sub>
+        <br />
+        <sub>Desenvolvedor</sub>
+      </a>
+    </td>
+  </tr>
+</table>
 ## Declaração de uso de IA
 
 Por se tratar de um tema de difícil entendimento e envolver programação
