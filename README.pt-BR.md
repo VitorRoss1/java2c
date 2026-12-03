@@ -12,19 +12,7 @@ Projeto em grupo da disciplina de Compiladores 1 (Engenharia de Software, UnB).
 
 ## O que o projeto faz
 
-Entra Java, sai C que compila e executa com o mesmo comportamento:
-
-```java
-// examples/exemplo1.java (trecho ilustrativo)
-static int soma(int a, int b) {
-    return a + b;
-}
-```
-
-```c
-/* Saída de ./protoparser --c-clean examples/exemplo1.java */
-/* TODO: colar aqui a saída real gerada pelo compilador */
-```
+Entra Java, sai C que compila e executa com o mesmo comportamento.
 
 ## Pipeline
 
